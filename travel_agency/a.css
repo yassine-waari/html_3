@@ -1,0 +1,11 @@
+.hero-travel {
+  background: url('https://picsum.photos/1600/700?travel') center/cover no-repeat;
+  min-height: 85vh;
+}
+.hero-travel h1, .hero-travel p {
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+.card img {
+  height: 220px;
+  object-fit: cover;
+}

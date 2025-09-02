@@ -1,0 +1,11 @@
+.hero {
+  background: url('https://picsum.photos/1600/600?food') center/cover no-repeat;
+  height: 80vh;
+}
+.hero h1, .hero p {
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+footer i {
+  margin: 0 5px;
+  cursor: pointer;
+}
